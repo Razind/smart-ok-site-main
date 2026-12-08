@@ -1,0 +1,35 @@
+[
+  {
+    "name": "logo-smartok.png",
+    "url": "https://xn----7sb5afmkel.xn--p1ai/wp-content/uploads/2025/01/img1.png",
+    "type": "original_company_logo"
+  },
+  {
+    "name": "phone-photo-v2.png",
+    "type": "AI-generated illustrative photograph",
+    "generator": "OpenAI ImageGen (built-in)",
+    "date": "2026-10-29",
+    "subject": "IP desk phone; device design based on the integration image"
+  },
+  {
+    "name": "integration-photo-v2.png",
+    "type": "AI-generated illustrative photograph",
+    "generator": "OpenAI ImageGen (built-in)",
+    "date": "2026-10-29",
+    "subject": "Office laptop and IP telephone"
+  },
+  {
+    "name": "support-photo-v2.png",
+    "type": "AI-generated illustrative photograph",
+    "generator": "OpenAI ImageGen (built-in)",
+    "date": "2026-10-29",
+    "subject": "Communications headset in an office"
+  },
+  {
+    "name": "fiber-photo-v2.png",
+    "type": "AI-generated illustrative photograph",
+    "generator": "OpenAI ImageGen (built-in)",
+    "date": "2026-10-29",
+    "subject": "Optical glass fibers"
+  }
+]
