@@ -56,6 +56,50 @@
     if (details.open) features.forEach(other => { if (other !== details) other.open = false; });
   }));
 
+  const brandCards = [...document.querySelectorAll('.brand-card')];
+  const brandPointer = matchMedia('(hover: hover) and (pointer: fine)');
+  const resetBrandCards = [];
+  brandCards.forEach(card => {
+    const surface = card.querySelector('.brand-card-surface');
+    const logo = card.querySelector('.brand-card-logo');
+    const showLogo = () => card.classList.toggle('has-logo', logo.naturalWidth > 0);
+    if (logo.complete) showLogo();
+    else logo.addEventListener('load', showLogo, { once: true });
+    logo.addEventListener('error', () => card.classList.remove('has-logo'));
+
+    let frame = 0;
+    let clientX = 0;
+    let clientY = 0;
+    const reset = () => {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      ['--brand-x', '--brand-y', '--brand-rotate-x', '--brand-rotate-y'].forEach(name => surface.style.removeProperty(name));
+    };
+    resetBrandCards.push(reset);
+    card.addEventListener('pointermove', e => {
+      if (!brandPointer.matches || reduceMotion.matches || e.pointerType === 'touch') return;
+      clientX = e.clientX;
+      clientY = e.clientY;
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        // Measure the stable outer card so its moving surface cannot shift the pointer target.
+        const bounds = card.getBoundingClientRect();
+        const x = Math.max(-1, Math.min(1, (clientX - bounds.left) / bounds.width * 2 - 1));
+        const y = Math.max(-1, Math.min(1, (clientY - bounds.top) / bounds.height * 2 - 1));
+        surface.style.setProperty('--brand-x', `${x * 5}px`);
+        surface.style.setProperty('--brand-y', `${y * 4}px`);
+        surface.style.setProperty('--brand-rotate-x', `${-y * 4}deg`);
+        surface.style.setProperty('--brand-rotate-y', `${x * 4}deg`);
+        frame = 0;
+      });
+    }, { passive: true });
+    card.addEventListener('pointerleave', reset);
+    card.addEventListener('pointercancel', reset);
+  });
+  const resetBrandMotion = () => resetBrandCards.forEach(reset => reset());
+  brandPointer.addEventListener('change', resetBrandMotion);
+  reduceMotion.addEventListener('change', resetBrandMotion);
+
   const form = document.querySelector('#inquiry-form');
   const message = document.querySelector('#inquiry-message');
   const status = document.querySelector('#form-status');

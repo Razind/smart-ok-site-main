@@ -47,5 +47,141 @@
     "license_url": "https://www.pexels.com/license/",
     "subject": "Operator wearing a headset while working at a laptop",
     "processing": "Resized without upscaling to fit 1600 x 1600 pixels and encoded as WebP; displayed with CSS object-fit cropping"
+  },
+  {
+    "name": "brands/yealink.png",
+    "type": "manufacturer_logo",
+    "brand": "Yealink",
+    "url": "https://ipmatika.ru/upload/medialibrary/fa9/Yealink_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/gigaset.png",
+    "type": "manufacturer_logo",
+    "brand": "Gigaset",
+    "url": "https://ipmatika.ru/upload/medialibrary/10a/Gigaset_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/3cx.png",
+    "type": "manufacturer_logo",
+    "brand": "3CX",
+    "url": "https://ipmatika.ru/upload/medialibrary/816/3CX_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/yeastar.png",
+    "type": "manufacturer_logo",
+    "brand": "Yeastar",
+    "url": "https://ipmatika.ru/upload/medialibrary/2b2/Yeastar_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/huain.png",
+    "type": "manufacturer_logo",
+    "brand": "Huain",
+    "url": "https://ipmatika.ru/upload/huain_logo.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/itc.png",
+    "type": "manufacturer_logo",
+    "brand": "ITC",
+    "url": "https://ipmatika.ru/upload/medialibrary/454/ITC_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/wi-tek.png",
+    "type": "manufacturer_logo",
+    "brand": "Wi-Tek",
+    "url": "https://ipmatika.ru/upload/medialibrary/1df/z9p235jbzbh6i7tm7w6emc3irz332mir/witek_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/fanvil.png",
+    "type": "manufacturer_logo",
+    "brand": "Fanvil",
+    "url": "https://ipmatika.ru/upload/medialibrary/af2/fanvil_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/jr.png",
+    "type": "manufacturer_logo",
+    "brand": "J&R",
+    "url": "https://ipmatika.ru/upload/JcR_logo.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/lg.png",
+    "type": "manufacturer_logo",
+    "brand": "LG",
+    "url": "https://ipmatika.ru/upload/logo-b2c.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/qbic.png",
+    "type": "manufacturer_logo",
+    "brand": "Qbic",
+    "url": "https://ipmatika.ru/upload/medialibrary/3ee/6v9b8360ipmsmpi75oqonm8vx2n82ec2/qbic_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/vt.png",
+    "type": "manufacturer_logo",
+    "brand": "VT",
+    "url": "https://ipmatika.ru/upload/medialibrary/1da/vt_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/agat-rt.png",
+    "type": "manufacturer_logo",
+    "brand": "Агат-РТ",
+    "url": "https://ipmatika.ru/upload/medialibrary/4d9/lxzja47h6xwd4p1srros3ulxwwromla7/agat_120.jpg",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/mts-link.png",
+    "type": "manufacturer_logo",
+    "brand": "МТС Линк",
+    "url": "https://ipmatika.ru/upload/MTS_Link_ru.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/geckotouch.png",
+    "type": "manufacturer_logo",
+    "brand": "Geckotouch",
+    "url": "https://ipmatika.ru/upload/geko_logo.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/wownet.png",
+    "type": "manufacturer_logo",
+    "brand": "Wownet",
+    "url": "https://ipmatika.ru/upload/WowNet_3.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
+  },
+  {
+    "name": "brands/t-mate.png",
+    "type": "manufacturer_logo",
+    "brand": "T-Mate",
+    "url": "https://ipmatika.ru/upload/T-mate_white.png",
+    "source_page": "https://ipmatika.ru/about/",
+    "processing": "Whitespace margins cropped; resized without upscaling for display; PNG encoding"
   }
 ]
