@@ -5,31 +5,47 @@
     "type": "original_company_logo"
   },
   {
-    "name": "phone-photo-v2.png",
-    "type": "AI-generated illustrative photograph",
-    "generator": "OpenAI ImageGen (built-in)",
-    "date": "2026-10-29",
-    "subject": "IP desk phone; device design based on the integration image"
+    "name": "phone-photo.webp",
+    "type": "stock photograph",
+    "source": "Pexels",
+    "url": "https://www.pexels.com/photo/ip-phone-in-data-center-room-17636234/",
+    "photographer": "panumas nikhomkhai",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "subject": "IP phone in a data center",
+    "processing": "Resized without upscaling to fit 1600 x 1600 pixels and encoded as WebP; displayed with CSS object-fit cropping"
   },
   {
-    "name": "integration-photo-v2.png",
-    "type": "AI-generated illustrative photograph",
-    "generator": "OpenAI ImageGen (built-in)",
-    "date": "2026-10-29",
-    "subject": "Office laptop and IP telephone"
+    "name": "network-photo.webp",
+    "type": "stock photograph",
+    "source": "Pexels",
+    "url": "https://www.pexels.com/photo/close-up-photo-of-cables-plugged-into-the-server-2881233/",
+    "photographer": "Brett Sayles",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "subject": "Network cables connected to server equipment",
+    "processing": "Resized without upscaling to fit 1600 x 1600 pixels and encoded as WebP; displayed with CSS object-fit cropping"
   },
   {
-    "name": "support-photo-v2.png",
-    "type": "AI-generated illustrative photograph",
-    "generator": "OpenAI ImageGen (built-in)",
-    "date": "2026-10-29",
-    "subject": "Communications headset in an office"
+    "name": "integration-photo.webp",
+    "type": "stock photograph",
+    "source": "Pexels",
+    "url": "https://www.pexels.com/photo/a-headset-on-a-laptop-7709093/",
+    "photographer": "MART PRODUCTION",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "subject": "Headset on a laptop",
+    "processing": "Resized without upscaling to fit 1600 x 1600 pixels and encoded as WebP; displayed with CSS object-fit cropping"
   },
   {
-    "name": "fiber-photo-v2.png",
-    "type": "AI-generated illustrative photograph",
-    "generator": "OpenAI ImageGen (built-in)",
-    "date": "2026-10-29",
-    "subject": "Optical glass fibers"
+    "name": "support-photo.webp",
+    "type": "stock photograph",
+    "source": "Pexels",
+    "url": "https://www.pexels.com/photo/photo-of-a-woman-in-a-white-shirt-holding-the-microphone-on-her-headset-7709208/",
+    "photographer": "MART PRODUCTION",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "subject": "Operator wearing a headset while working at a laptop",
+    "processing": "Resized without upscaling to fit 1600 x 1600 pixels and encoded as WebP; displayed with CSS object-fit cropping"
   }
 ]
